@@ -1,19 +1,19 @@
 {
-    "version": "0.50.0",
+    "version": "0.51.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wainmann/agent-manager/releases/download/v0.50.0/agent-manager_0.50.0_windows_amd64.zip",
+            "url": "https://github.com/wainmann/agent-manager/releases/download/v0.51.0/agent-manager_0.51.0_windows_amd64.zip",
             "bin": [
                 "agent-manager.exe"
             ],
-            "hash": "7b99e9179cd48e8a7808e22a24c995cdb401a80883cc8da455ed9ae7f58a532e"
+            "hash": "968920985139d5ceeaa51eed415e8c3b6addfcd40cd25c3b35f9261ec90c4f43"
         },
         "arm64": {
-            "url": "https://github.com/wainmann/agent-manager/releases/download/v0.50.0/agent-manager_0.50.0_windows_arm64.zip",
+            "url": "https://github.com/wainmann/agent-manager/releases/download/v0.51.0/agent-manager_0.51.0_windows_arm64.zip",
             "bin": [
                 "agent-manager.exe"
             ],
-            "hash": "5c5a27be101eaa8fed63e80353ab7df63669290337a91a468ed48d8909e52cc3"
+            "hash": "6062074d143d29d34c6b9af4fc1db2b3bf60f1a333bec41891592164db08f377"
         }
     },
     "homepage": "https://agent-manager.dev/",
